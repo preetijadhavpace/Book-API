@@ -40,5 +40,7 @@ the server runs on:
 | PUT    | `/books/:id` | Update an existing book |
 | DELETE | `/books/:id` | Delete a book           |
 
+## 🧪 API Testing
+All API endpoints were tested using **Thunder Client** (VS Code extension) for simplicity and local development.
 
 👩‍💻 Project by Preeti Sudheer Jadhav
