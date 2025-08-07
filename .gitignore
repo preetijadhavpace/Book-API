@@ -1,0 +1,15 @@
+# Node modules folder
+node_modules/
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# System files
+.DS_Store
+Thumbs.db
